@@ -1,0 +1,24 @@
+Mcp Server Architecture
+
+AI Model (ChatGPT / Claude / Agent)
+            ↓
+        MCP Client
+            ↓
+      MCP Server (tum banaogi)
+            ↓
+     Your .NET APIs
+            ↓
+        Database
+
+
+Big picture 
+
+AI / Postman
+     ↓
+MCP Controller  
+     ↓
+Tools (AssetTool, EmployeeTool, AssignmentTool)
+     ↓
+Backend APIs
+     ↓
+Database

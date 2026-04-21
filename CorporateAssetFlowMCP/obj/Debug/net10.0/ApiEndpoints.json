@@ -1,0 +1,589 @@
+[
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "AddAsset",
+    "RelativePath": "api/Asset/AddAsset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.AddAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "AddEmployee",
+    "RelativePath": "api/Asset/AddEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.AddEmployeeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "AssignAsset",
+    "RelativePath": "api/Asset/AssignAsset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.AssignAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "DeleteAsset",
+    "RelativePath": "api/Asset/DeleteAsset",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serialNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "DeleteEmployee",
+    "RelativePath": "api/Asset/DeleteEmployee",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetAssetCount",
+    "RelativePath": "api/Asset/GetAssetCount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "CorporateAssetFlow.DTO.VM.GetAssetCountRS",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetAssetList",
+    "RelativePath": "api/Asset/GetAssetList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetAssetListRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetAssetName",
+    "RelativePath": "api/Asset/GetAssetName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetAssetNameRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetAssetTypeCount",
+    "RelativePath": "api/Asset/GetAssetTypeCount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetAssetTypeCountRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetAssignmentDetails",
+    "RelativePath": "api/Asset/GetAssignmentDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetAssignmentDetailsRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetEmployeeDetail",
+    "RelativePath": "api/Asset/GetEmployeeDetail",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetEmployeeDetailRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetEmployeeName",
+    "RelativePath": "api/Asset/GetEmployeeName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetEmployeeNameRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "GetLkpAssetType",
+    "RelativePath": "api/Asset/GetLkpAssetType",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[CorporateAssetFlow.DTO.VM.GetLkpAssetTypeRS, CorporateAssetFlow, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "ReturnAsset",
+    "RelativePath": "api/Asset/ReturnAsset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.ReturnAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "UpdateAsset",
+    "RelativePath": "api/Asset/UpdateAsset",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.UpdateAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "UpdateEmployee",
+    "RelativePath": "api/Asset/UpdateEmployee",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.UpdateEmployeeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "Root",
+    "RelativePath": "mcp",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetAssetCount",
+    "RelativePath": "mcp/assetcount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetAssetNames",
+    "RelativePath": "mcp/assetnames",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetAssets",
+    "RelativePath": "mcp/assets",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "AddAsset",
+    "RelativePath": "mcp/assets",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.AddAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "UpdateAsset",
+    "RelativePath": "mcp/assets",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.UpdateAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "DeleteAsset",
+    "RelativePath": "mcp/assets",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serialNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetAssetTypeCount",
+    "RelativePath": "mcp/assettypecount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "AssignAsset",
+    "RelativePath": "mcp/assign",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.AssignAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetAssignments",
+    "RelativePath": "mcp/assignments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetEmployeeNames",
+    "RelativePath": "mcp/employeenames",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetEmployees",
+    "RelativePath": "mcp/employees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "AddEmployee",
+    "RelativePath": "mcp/employees",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.AddEmployeeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "UpdateEmployee",
+    "RelativePath": "mcp/employees",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.UpdateEmployeeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "DeleteEmployee",
+    "RelativePath": "mcp/employees",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employeeCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "GetLkpAssetType",
+    "RelativePath": "mcp/lkpassettypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlowMCP.MCP.Controllers.McpController",
+    "Method": "ReturnAsset",
+    "RelativePath": "mcp/return",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "CorporateAssetFlow.DTO.VM.ReturnAssetRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
