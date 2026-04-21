@@ -86,3 +86,4 @@ C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\refint\Corp
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.pdb
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.genruntimeconfig.cache
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\ref\CorporateAssetFlowMCP.dll
+C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.sourcelink.json
