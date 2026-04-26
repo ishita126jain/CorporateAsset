@@ -1,10 +1,12 @@
+using CorporateAssetFlow.DTO.VM;
+using Microsoft.Extensions.Configuration;
+using ModelContextProtocol.Server;
 using System;
+using System.ComponentModel;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
-using CorporateAssetFlow.DTO.VM;
-using Microsoft.Extensions.Configuration;
 
 namespace CorporateAssetFlowMCP.MCP.Tools
 {
@@ -13,6 +15,7 @@ namespace CorporateAssetFlowMCP.MCP.Tools
     /// Uses HttpClient injected by DI. Base URL is configurable via HttpClient.BaseAddress or configuration key "AssetApi:BaseUrl".
     /// Methods return response body as string and throw HttpRequestException on non-success.
     /// </summary>
+    [McpServerToolType]
     public class EmployeeTool
     {
         private readonly HttpClient _httpClient;
@@ -97,30 +100,37 @@ namespace CorporateAssetFlowMCP.MCP.Tools
         // 🔥 MCP TOOL METHODS (CLAUDE USES THESE)
 
         // GET
-        public async Task<string> GetEmployeeDetailTool(int pageSize, int pageNumber)
+        [McpServerTool(Name = "get_employees", Title = "Gets a paginated list of all employees including their employee code, name, department, and contact details.")]
+        public async Task<string> GetEmployees(
+            [Description("Number of records to return per page.")] int pageSize,
+            [Description("Page number to retrieve, starting from 1.")] int pageNumber)
         {
             return await GetEmployeeDetail(pageSize, pageNumber);
         }
 
-        public async Task<string> GetEmployeeNameTool()
+        [McpServerTool(Name = "get_employee_names", Title = "Returns a dropdown list of all employee names and codes, useful for lookups and assignment forms.")]
+        public async Task<string> GetEmployeeNames()
         {
             return await GetEmployeeName();
         }
 
-        // POST (FULL DTO SUPPORT)
-        public async Task<string> AddEmployeeTool(AddEmployeeRequest request)
+        [McpServerTool(Name = "create_employee", Title = "Adds a new employee record to the system. Requires employee name, code, department, and contact info.")]
+        public async Task<string> CreateEmployee(
+            [Description("Full employee details to create. Includes fields: employeeCode, employeeName, department, email, phone, etc.")] AddEmployeeRequest request)
         {
             return await AddEmployee(request);
         }
 
-        // PUT (FULL DTO SUPPORT)
-        public async Task<string> UpdateEmployeeTool(UpdateEmployeeRequest request)
+        [McpServerTool(Name = "update_employee", Title = "Updates an existing employee's details using their employee code as the identifier.")]
+        public async Task<string> UpdateEmployeeDetails(
+            [Description("Updated employee details. Must include the existing employeeCode to identify which record to update.")] UpdateEmployeeRequest request)
         {
             return await UpdateEmployee(request);
         }
 
-        // DELETE
-        public async Task<string> DeleteEmployeeTool(string employeeCode)
+        [McpServerTool(Name = "delete_employee", Title = "Permanently deletes an employee record from the system using their employee code.")]
+        public async Task<string> DeleteEmployeeByCode(
+            [Description("The unique employee code of the employee to delete.")] string employeeCode)
         {
             return await DeleteEmployee(employeeCode);
         }

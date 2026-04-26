@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CorporateAssetFlowMCP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c9cccd73218fa726f2e653f71ebf3aba2d6edf5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43e922548912dcca5385fe1d682ce33b11be358b")]
 [assembly: System.Reflection.AssemblyProductAttribute("CorporateAssetFlowMCP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CorporateAssetFlowMCP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

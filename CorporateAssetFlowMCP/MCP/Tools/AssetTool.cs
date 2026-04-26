@@ -1,11 +1,14 @@
-﻿using System;
+﻿using CorporateAssetFlow.DTO.VM;
+using Microsoft.Extensions.Configuration;
+using ModelContextProtocol;
+using ModelContextProtocol.Server;
+using System;
+using System.ComponentModel;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
-using CorporateAssetFlow.DTO.VM;
-using Microsoft.Extensions.Configuration;
-using ModelContextProtocol.Server;
+
 
 namespace CorporateAssetFlowMCP.MCP.Tools
 {
@@ -15,6 +18,7 @@ namespace CorporateAssetFlowMCP.MCP.Tools
     /// All methods return API response body as string. Exceptions are thrown on non-success status codes.
     /// </summary>
 
+    [McpServerToolType]
     public class AssetTool
     {
         private readonly HttpClient _httpClient;
@@ -125,45 +129,55 @@ namespace CorporateAssetFlowMCP.MCP.Tools
         // 🔥 MCP TOOL METHODS(CLAUDE USES THESE)
 
         // GET
-        public async Task<string> GetAssetListTool(int pageSize, int pageNumber)
+        [McpServerTool(Name = "get_assets", Title = "Gets a paginated list of all corporate assets including details like serial number, asset type, and assigned employee.")]
+        public async Task<string> GetAsset(
+            [Description("Number of records to return per page.")] int pageSize,
+            [Description("Page number to retrieve, starting from 1.")] int pageNumber)
         {
             return await GetAssetList(pageSize, pageNumber);
         }
 
-        public async Task<string> GetAssetCountTool()
+        [McpServerTool(Name = "get_asset_count", Title = "Returns the total count of all assets registered in the system.")]
+        public async Task<string> GetAssetCountSummary()
         {
             return await GetAssetCount();
         }
 
-        public async Task<string> GetAssetTypeCountTool()
+        [McpServerTool(Name = "get_asset_type_count", Title = "Returns the count of assets grouped by asset type (e.g. Laptop, Mobile, etc.).")]
+        public async Task<string> GetAssetTypeSummary()
         {
             return await GetAssetTypeCount();
         }
 
-        public async Task<string> GetAssetNameTool()
+        [McpServerTool(Name = "get_asset_names", Title = "Returns a dropdown list of all asset names available in the system.")]
+        public async Task<string> GetAssetNames()
         {
             return await GetAssetName();
         }
 
-        public async Task<string> GetAssetTypeTool()
+        [McpServerTool(Name = "get_asset_types", Title = "Returns a lookup list of all asset types (e.g. Laptop, Mobile, Tablet) available in the system.")]
+        public async Task<string> GetAssetTypes()
         {
             return await GetLkpAssetType();
         }
 
-        // POST (FULL DTO SUPPORTED)
-        public async Task<string> AddAssetTool(AddAssetRequest request)
+        [McpServerTool(Name = "create_asset", Title = "Adds a new asset to the system. Requires asset name, type, serial number, and other details.")]
+        public async Task<string> CreateAsset(
+            [Description("Full asset details to create. Includes fields: assetName, assetTypeId, serialNumber, purchaseDate, warrantyExpiry, etc.")] AddAssetRequest request)
         {
             return await AddAsset(request);
         }
 
-        // PUT (FULL DTO SUPPORTED)
-        public async Task<string> UpdateAssetTool(UpdateAssetRequest request)
+        [McpServerTool(Name = "update_asset", Title = "Updates an existing asset's details using its serial number as the identifier.")]
+        public async Task<string> UpdateAssetDetails(
+            [Description("Updated asset details. Must include the existing serialNumber to identify which asset to update.")] UpdateAssetRequest request)
         {
             return await UpdateAsset(request);
         }
 
-        // DELETE
-        public async Task<string> DeleteAssetTool(string serialNumber)
+        [McpServerTool(Name = "delete_asset", Title = "Permanently deletes an asset from the system using its serial number.")]
+        public async Task<string> DeleteAssetBySerial(
+            [Description("The unique serial number of the asset to delete.")] string serialNumber)
         {
             return await DeleteAsset(serialNumber);
         }

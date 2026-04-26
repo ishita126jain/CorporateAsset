@@ -6,6 +6,7 @@ C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAs
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.csproj.CoreCompileInputs.cache
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.MvcApplicationPartsAssemblyInfo.cs
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.MvcApplicationPartsAssemblyInfo.cache
+C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.sourcelink.json
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\bin\Debug\net10.0\CorporateAssetFlow.deps.json
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\bin\Debug\net10.0\CorporateAssetFlow.runtimeconfig.json
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\bin\Debug\net10.0\CorporateAssetFlow.staticwebassets.endpoints.json
@@ -86,4 +87,3 @@ C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\refint\Corp
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.pdb
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.genruntimeconfig.cache
 C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\ref\CorporateAssetFlowMCP.dll
-C:\Projects\Corporate Assest\CorporateAssetFlowMCP\obj\Debug\net10.0\CorporateAssetFlowMCP.sourcelink.json

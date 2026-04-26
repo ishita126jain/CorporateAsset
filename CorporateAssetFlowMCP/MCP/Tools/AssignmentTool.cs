@@ -1,10 +1,13 @@
+using CorporateAssetFlow.DTO.VM;
+using Microsoft.Extensions.Configuration;
+using ModelContextProtocol.Server;
 using System;
+using System.ComponentModel;
 using System.Net.Http;
 using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
-using CorporateAssetFlow.DTO.VM;
-using Microsoft.Extensions.Configuration;
+
 
 namespace CorporateAssetFlowMCP.MCP.Tools
 {
@@ -13,6 +16,7 @@ namespace CorporateAssetFlowMCP.MCP.Tools
     /// Uses HttpClient injected by DI. Base URL is configurable via HttpClient.BaseAddress or configuration key "AssetApi:BaseUrl".
     /// Methods return response body as string and throw HttpRequestException on non-success.
     /// </summary>
+    [McpServerToolType]
     public class AssignmentTool
     {
         private readonly HttpClient _httpClient;
@@ -82,22 +86,28 @@ namespace CorporateAssetFlowMCP.MCP.Tools
         // 🔥 MCP TOOL METHODS (CLAUDE USES THESE)
 
         // GET
-        public async Task<string> GetAssignmentDetailsTool(int pageSize, int pageNumber)
+        [McpServerTool(Name = "get_assignments", Title = "Gets a paginated list of all asset assignments showing which employee has which asset, assignment date, and return status.")]
+        public async Task<string> GetAssignments(
+            [Description("Number of records to return per page.")] int pageSize,
+            [Description("Page number to retrieve, starting from 1.")] int pageNumber)
         {
             return await GetAssignmentDetails(pageSize, pageNumber);
         }
 
-        // POST - Assign Asset (FULL DTO SUPPORT)
-        public async Task<string> AssignAssetTool(AssignAssetRequest request)
+        [McpServerTool(Name = "assign_asset", Title = "Assigns a specific asset to an employee. Creates an assignment record linking the asset serial number to the employee code.")]
+        public async Task<string> AssignAssetToEmployee(
+            [Description("Assignment details including serialNumber of the asset and employeeCode of the employee to assign it to, plus assignment date.")] AssignAssetRequest request)
         {
             return await AssignAsset(request);
         }
 
-        // POST - Return Asset (FULL DTO SUPPORT)
-        public async Task<string> ReturnAssetTool(ReturnAssetRequest request)
+        [McpServerTool(Name = "return_asset", Title = "Records the return of a previously assigned asset from an employee. Marks the assignment as returned with the return date.")]
+        public async Task<string> ReturnAssignedAsset(
+            [Description("Return details including serialNumber of the asset being returned and the returnDate.")] ReturnAssetRequest request)
         {
             return await ReturnAsset(request);
         }
-
     }
+
 }
+

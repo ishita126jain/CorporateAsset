@@ -65,7 +65,10 @@ builder.Services.AddScoped<AssignmentTool>();
 // =========================
 builder.Services
     .AddMcpServer()
-    .WithHttpTransport()
+    .WithHttpTransport(options =>
+    {
+        options.Stateless = true;
+    })
     .WithToolsFromAssembly(typeof(AssetTool).Assembly);
 
 // =========================
@@ -96,12 +99,12 @@ if (app.Environment.IsDevelopment())
 
 app.UseCors("AllowAll");
 
-app.UseHttpsRedirection();
+//app.UseHttpsRedirection();
 app.UseAuthorization();
 
 app.MapControllers();
 
 // 🔥 IMPORTANT
-app.MapMcp();
+app.MapMcp("/mcp");
 
 app.Run();

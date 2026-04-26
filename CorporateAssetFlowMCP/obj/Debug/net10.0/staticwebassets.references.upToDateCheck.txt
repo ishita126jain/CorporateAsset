@@ -24,3 +24,15 @@ C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebasset
 C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
 C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
 C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
+C:\Projects\Corporate Assest\CorporateAssetFlow\obj\Debug\net10.0\staticwebassets.build.json
