@@ -1,4 +1,5 @@
-﻿using CorporateAssetFlow.DTO.VM;
+﻿using Azure.Core;
+using CorporateAssetFlow.DTO.VM;
 using Microsoft.Extensions.Configuration;
 using ModelContextProtocol;
 using ModelContextProtocol.Server;
@@ -112,6 +113,17 @@ namespace CorporateAssetFlowMCP.MCP.Tools
             return await ReadResponseAsStringAsync(response).ConfigureAwait(false);
         }
 
+        public async Task<string> AddAssetType(AssetTypeRQ assetType)
+        {
+            if (assetType == null) throw new ArgumentNullException(nameof(assetType));
+
+            var json = JsonSerializer.Serialize(assetType, new JsonSerializerOptions { PropertyNamingPolicy = JsonNamingPolicy.CamelCase });
+            using var content = new StringContent(json, Encoding.UTF8, "application/json");
+
+            using var response = await _httpClient.PostAsync("AddAssetType", content).ConfigureAwait(false);
+            return await ReadResponseAsStringAsync(response).ConfigureAwait(false);
+        }
+
         private static async Task<string> ReadResponseAsStringAsync(HttpResponseMessage response)
         {
             if (response == null) throw new ArgumentNullException(nameof(response));
@@ -122,7 +134,6 @@ namespace CorporateAssetFlowMCP.MCP.Tools
                 var message = $"Request failed with status {(int)response.StatusCode} ({response.ReasonPhrase}). Response: {body}";
                 throw new HttpRequestException(message);
             }
-
             return body;
         }
 
@@ -180,6 +191,13 @@ namespace CorporateAssetFlowMCP.MCP.Tools
             [Description("The unique serial number of the asset to delete.")] string serialNumber)
         {
             return await DeleteAsset(serialNumber);
+        }
+
+        [McpServerTool(Name = "create_asset_type", Title = "Adds a new asset type to the system (e.g. Monitor, Printer, etc.).")]
+        public async Task<string> CreateAssetType(
+            [Description("Details of the new asset type to add.")] AssetTypeRQ assetType)
+        {
+            return await AddAssetType(assetType);
         }
     }
 }

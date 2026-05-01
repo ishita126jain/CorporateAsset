@@ -17,6 +17,22 @@
   },
   {
     "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
+    "Method": "AddAssetType",
+    "RelativePath": "api/Asset/AddAssetType",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "assetType",
+        "Type": "CorporateAssetFlow.DTO.VM.AssetTypeRQ",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CorporateAssetFlow.Controllers.AssetController",
     "Method": "AddEmployee",
     "RelativePath": "api/Asset/AddEmployee",
     "HttpMethod": "POST",
